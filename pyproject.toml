@@ -19,6 +19,7 @@ LinkedIn = "https://in.linkedin.com/in/dhruvpratapsingh30"
 Portfolio = "https://iamdpsingh.vercel.app/"
 
 [project.scripts]
+sector-correlation-heatmap-workspace = "sector_correlation_heatmap.workspace:main"
 sector-correlation-heatmap = "sector_correlation_heatmap.boundary:main"
 
 [dependency-groups]
