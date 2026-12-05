@@ -1,0 +1,105 @@
+{
+  "schema_version": "mdp-request-v1",
+  "dataset_id": "synthetic-v1",
+  "as_of": "2026-12-01T00:00:00Z",
+  "knowledge_mode": "SYSTEM_KNOWN",
+  "records": [
+    {
+      "source_id": "synthetic-1",
+      "published_at": "2026-11-01T00:00:00Z",
+      "captured_at": "2026-11-01T00:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "64f4847e2edec8795ae05b246d9822f35f539983b01c290fe52b098e4c7e0d3f",
+      "payload": {
+        "instrument": "XLK",
+        "currency": "USD",
+        "adjustment": "split_dividend_adjusted",
+        "closes": [
+          {
+            "date": "2026-01-01",
+            "price": "100"
+          },
+          {
+            "date": "2026-01-02",
+            "price": "110"
+          },
+          {
+            "date": "2026-01-03",
+            "price": "121"
+          },
+          {
+            "date": "2026-01-04",
+            "price": "108.9"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "synthetic-2",
+      "published_at": "2026-11-01T00:00:00Z",
+      "captured_at": "2026-11-01T00:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "a41721d87d67c8835ad241a3501e2ac019c402637a2630a1ff4ce050b9716fca",
+      "payload": {
+        "instrument": "XLF",
+        "currency": "USD",
+        "adjustment": "split_dividend_adjusted",
+        "closes": [
+          {
+            "date": "2026-01-01",
+            "price": "200"
+          },
+          {
+            "date": "2026-01-02",
+            "price": "220"
+          },
+          {
+            "date": "2026-01-03",
+            "price": "242"
+          },
+          {
+            "date": "2026-01-04",
+            "price": "217.8"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "synthetic-3",
+      "published_at": "2026-11-01T00:00:00Z",
+      "captured_at": "2026-11-01T00:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "46e79e7daee7aa1aa61afd3866ae0be8e9af5a502d5464c9f5eb19fdfadd2f8b",
+      "payload": {
+        "instrument": "FLAT",
+        "currency": "USD",
+        "adjustment": "split_dividend_adjusted",
+        "closes": [
+          {
+            "date": "2026-01-01",
+            "price": "100"
+          },
+          {
+            "date": "2026-01-02",
+            "price": "100"
+          },
+          {
+            "date": "2026-01-03",
+            "price": "100"
+          },
+          {
+            "date": "2026-01-04",
+            "price": "100"
+          }
+        ]
+      }
+    }
+  ],
+  "options": {
+    "window": 3,
+    "currency": "USD"
+  }
+}

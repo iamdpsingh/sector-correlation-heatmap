@@ -1,0 +1,21 @@
+{
+  ".github/workflows/checks.yml": "486c466dab464de7052c7868e70faacd4c2bbd71a7cf9e500d77b28bad0c6a02",
+  ".python-version": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+  "examples/MANIFEST.json": "c24643a96937ed60b1fea3a7ff9fe04a4d94894ace08414143cb5111727ac5f3",
+  "examples/policy.json": "1b669765c6c1a3f72c4c90cda4239446a2005394ee941f9ec1e8e26b9b82f03f",
+  "examples/request.json": "3dd72fb68b43336401d4cf4cb25ecf7ce0e86fcc988b95e6060cf1107308a792",
+  "pyproject.toml": "bc45f3036d24fc8dce3a8320841ca509e266c9835c00fc04e3a6a19dca4131bf",
+  "schemas/options-v1.json": "56bca6204ff848b83f791d467c04d14cd28b471298ed9af492fdf2e2c63effea",
+  "schemas/payload-v1.json": "9deeb8ad69319d364fe3ea43bc711ca3beb6a91bfccd6e757bde1904ae392a55",
+  "schemas/policy-v1.json": "d7d649742f2817cdb6c7baf23fed8885dc9e102ad12fdfe90a3500237cca9f7c",
+  "schemas/request-v1.json": "f59cb9f8489ac257c898c73e90c3895fc674a51b79bd0dae02e650aeffbc6f65",
+  "schemas/result-v1.json": "97a57e593fca4a42ac0fa747a30111cc9a0b29e09554465e38ef97d72d5e6349",
+  "src/av_sector_correlation_heatmap/__init__.py": "c7c6d7096a5b35d9739c2e88193ecf04deb0738cf302c1a6428997139534f1de",
+  "src/av_sector_correlation_heatmap/__main__.py": "6da65ed907d18687243347385da8631199efc3450a9b5628b03ddfb3647978a7",
+  "src/av_sector_correlation_heatmap/boundary.py": "fe19ea2ed528286bc997575a868fdcfbc5b510b4ce5e0aa030c0cbf87c82e193",
+  "src/av_sector_correlation_heatmap/engine.py": "4529329cbd7964c357def4aa5bdffa737b6cc37de39dd7df350e61dab3826a1c",
+  "tests/conftest.py": "51343b85578d8f51a88f920463f217d9d82d712767f43bbf02d7e7047c8cd17e",
+  "tests/test_boundary.py": "322c0d9d230bdd09206358697f62f12167d5ae4f6319d59ae1f28a32262933b9",
+  "tests/test_engine.py": "53624926554db3d30ee4db6135a3ff86dafb6c37c32988efeec677a64a4faae4",
+  "uv.lock": "88e811f72cc4e313af1ee2ef8ee40d480b78449b033c1b5ba47a03e7736eb41a"
+}

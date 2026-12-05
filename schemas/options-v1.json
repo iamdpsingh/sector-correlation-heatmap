@@ -1,0 +1,22 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "window": {
+      "default": 30,
+      "maximum": 252,
+      "minimum": 2,
+      "title": "Window",
+      "type": "integer"
+    },
+    "currency": {
+      "pattern": "^[A-Z]{3}$",
+      "title": "Currency",
+      "type": "string"
+    }
+  },
+  "required": [
+    "currency"
+  ],
+  "title": "Options",
+  "type": "object"
+}
