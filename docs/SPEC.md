@@ -24,15 +24,15 @@ Limits: 2 MB request/policy file each, 4,000 source records maximum, 34 signific
 
 ```sh
 uv sync --locked --python 3.12
-uv run --locked arthaventure-sector-correlation-heatmap run --file examples/request.json --policy examples/policy.json --principal researcher
-uv run --locked arthaventure-sector-correlation-heatmap run --file examples/request.json --policy examples/policy.json --principal researcher --format markdown
-uv run --locked arthaventure-sector-correlation-heatmap schema --kind payload
+uv run --locked sector-correlation-heatmap run --file examples/request.json --policy examples/policy.json --principal researcher
+uv run --locked sector-correlation-heatmap run --file examples/request.json --policy examples/policy.json --principal researcher --format markdown
+uv run --locked sector-correlation-heatmap schema --kind payload
 uv run --locked ruff check .
 uv run --locked ruff format --check .
-uv run --locked pytest --cov=av_sector_correlation_heatmap --cov-report=term-missing --cov-fail-under=90
+uv run --locked pytest --cov=sector_correlation_heatmap --cov-report=term-missing --cov-fail-under=90
 uv build --no-build-isolation
-uv export --locked --format requirements.txt --no-emit-project --all-groups --output-file /tmp/arthaventure-sector-correlation-heatmap-requirements.txt
-uv run --locked pip-audit --disable-pip --require-hashes -r /tmp/arthaventure-sector-correlation-heatmap-requirements.txt --progress-spinner off
+uv export --locked --format requirements.txt --no-emit-project --all-groups --output-file /tmp/sector-correlation-heatmap-requirements.txt
+uv run --locked pip-audit --disable-pip --require-hashes -r /tmp/sector-correlation-heatmap-requirements.txt --progress-spinner off
 ```
 
 Use an isolated `UV_PROJECT_ENVIRONMENT` for the Python 3.13 matrix. CI definitions pin official checkout/setup-uv action commits, use read-only repository permission and repeat offline functional tests plus separately network-dependent dependency audits. The CI file exists locally; no hosted CI run is claimed until the project has a remote and actual run evidence.

@@ -2,7 +2,7 @@ from datetime import UTC, datetime
 
 import pytest
 
-from av_sector_correlation_heatmap.boundary import digest, execute
+from sector_correlation_heatmap.boundary import digest, execute
 
 
 def calculate(sample, policy):

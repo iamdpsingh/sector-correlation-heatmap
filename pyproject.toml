@@ -3,7 +3,7 @@ requires = ["hatchling>=1.27,<2"]
 build-backend = "hatchling.build"
 
 [project]
-name = "arthaventure-sector-correlation-heatmap"
+name = "sector-correlation-heatmap"
 version = "0.1.0"
 description = "Sector Correlation Heatmap: independent auditable research core"
 requires-python = ">=3.12,<3.15"
@@ -13,18 +13,19 @@ authors = [{name = "Dhruv Pratap Singh"}]
 dependencies = ["pydantic>=2.12,<3"]
 
 [project.urls]
+Repository = "https://github.com/iamdpsingh/sector-correlation-heatmap"
 Context = "https://github.com/iamdpsingh/financial-platform-context"
 LinkedIn = "https://in.linkedin.com/in/dhruvpratapsingh30"
 Portfolio = "https://iamdpsingh.vercel.app/"
 
 [project.scripts]
-arthaventure-sector-correlation-heatmap = "av_sector_correlation_heatmap.boundary:main"
+sector-correlation-heatmap = "sector_correlation_heatmap.boundary:main"
 
 [dependency-groups]
 dev = ["pytest>=8.3,<10", "pytest-cov>=6,<8", "ruff>=0.11,<1", "hatchling>=1.27,<2", "jsonschema>=4.23,<5", "pip-audit>=2.9,<3"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/av_sector_correlation_heatmap"]
+packages = ["src/sector_correlation_heatmap"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
