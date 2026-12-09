@@ -60,3 +60,11 @@ The repository, installable distribution, CLI and Python module use neutral name
 ## Durable private runs
 
 Formal platform component **89**; alias MDP-06. [Workspace guide](docs/WORKSPACE.md) covers private run history, actor-bound idempotency, integrity verification, retention/purge and signed backup/restore. [Current acceptance and remaining work](docs/FINTECH_ACCEPTANCE.md) distinguishes passing local checks from full-product qualification.
+
+## View the heatmap
+
+```sh
+uv run --locked python -m sector_correlation_heatmap.report --file examples/request.json --policy examples/policy.json --principal researcher
+```
+
+The terminal report uses a fixed -1 to +1 scale and numeric cells, so it stays readable with `--color never`. Unavailable correlations display NA with reasons, alongside aligned observation counts and dates. Use `--format csv` for a long-form matrix with one row per ordered pair, explicit unavailable reasons and the result hash. The report runs the same validated analysis and does not load results from unverified files. The example uses synthetic prices. Data source and sector proxy coverage remain separate requirements.
